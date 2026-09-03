@@ -74,7 +74,7 @@ function ProjectPage() {
   const project = Route.useLoaderData();
 
   return (
-    <main className="min-h-screen bg-background px-6 py-20 font-mono text-foreground">
+    <main className="min-h-screen bg-background px-6 py-20 font-sans text-foreground">
       <article className="w-full">
         <p className="md-token text-sm">
           <Link to="/" className="hover:text-foreground">
