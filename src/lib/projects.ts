@@ -40,24 +40,24 @@ export const projects: Project[] = [
       "In production across TBC's digital products, used daily by hundreds of thousands of customers.",
   },
   {
-    slug: "paste-bio",
+    slug: "scai-training",
     category: "selected",
     kind: "web",
-    name: "paste.bio",
-    tagline: "Online booking for solo pros — on the web",
+    name: "SCAI",
+    tagline: "Voice-first English practice for real work calls — on the web",
     role: "Solo creator — idea, design, code, release",
     platform: "Web",
     stack: "React, TypeScript, Supabase",
     contribution: "Product design, UX/UI, development, launch",
-    status: "Live at paste.bio",
-    link: { url: "https://paste.bio", label: "paste.bio" },
+    status: "Live at scai.training",
+    link: { url: "https://scai.training", label: "scai.training" },
     overview:
-      "paste.bio gives solo professionals a booking page and a link-in-bio profile in one: services, dynamic pricing, public booking, and automated reminders.",
+      "SCAI lets people practice work English out loud: a live voice call with an AI customer, guest, or patient, followed by scores and better phrasing — alone or with a whole team.",
     design:
-      "A clean public page a client can book from in seconds, and a simple dashboard for the pro — services, clients, and appointments without the admin feel.",
+      "A call-first experience: pick a real workplace scenario, talk, get feedback. The interface stays out of the way so speaking — the scary part — is the whole focus.",
     build:
-      "React + TypeScript with Supabase for auth, data, and edge functions; Paddle for payments. The only web project in a lineup of native apps.",
-    outcome: "Live on the web at paste.bio.",
+      "React + TypeScript with Supabase for auth, data, and edge functions; all AI calls run server-side. The only web project in a lineup of native apps.",
+    outcome: "Live on the web at scai.training.",
   },
   {
     slug: "brain-snacks",
