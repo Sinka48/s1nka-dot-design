@@ -12,6 +12,11 @@ _(none)_
 
 ## ✅ Done
 
+- **2026-12-11 — paste.bio → SCAI swap (`988ee7a`, `665a703`)**
+  - Selected Projects: SCAI (scai.training) replaces paste.bio — `src/lib/projects.ts`, sitemap, llms.txt, prerender routes
+  - Custom icon: SCAI lime `#9BE564` bg + black waveform (`public/images/scai-training-icon.webp`)
+  - Repo had flipped back to PRIVATE → Pages was disabled; made public again, Pages re-enabled (workflow build, cname s1nka.com), deploy green
+
 - **2026-08-12 — Full IA upgrade (audit response, `cc20dbe`)**
   - Project case-study pages: `/projects` + 4 detail pages (Overview/Design/Build/Outcome, role/stack/status), data in `src/lib/projects.ts`
   - Real name "Kakhaber Sinauridze" on site + title (already public as App Store seller name)
