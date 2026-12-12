@@ -564,6 +564,9 @@ button:focus-visible,.ni:focus-visible{outline:2px solid #FDBA2D;outline-offset:
 .modal .foot span{flex:1;font-size:11.5px;color:#6B7689;line-height:1.4}
 .modal .go{border:0;border-radius:24px;background:#10274A;color:#fff;font-weight:700;font-size:14px;padding:13px 22px;flex:none}
 .helpb{width:36px;height:36px;border-radius:50%;border:0;background:#ECEFF7;color:#10274A;font-weight:700;font-size:15px;flex:none}
+
+.modal>p{margin-bottom:10px}.modal li{margin-bottom:4px}
+@media (max-width:759px){.modal{padding:22px 20px 18px;border-radius:22px}.modal h1{font-size:19px}}
 </style></head><body>
 <header id="bar"><div class="brand2"><i><svg
  
@@ -618,15 +621,11 @@ button:focus-visible,.ni:focus-visible{outline:2px solid #FDBA2D;outline-offset:
 <div id="intro" role="dialog" aria-modal="true" aria-labelledby="introT"><div class="modal">
 <div class="eyebrow">თოდუას კლინიკა · მობილური აპლიკაცია</div>
 <h1 id="introT">ანალიზები ბინაზე: ინტერაქტიული პროტოტიპი</h1>
-<h2>რა არის</h2>
-<p>ეს არის ლაბორატორიული ანალიზების ბინაზე გამოძახების სერვისის მუშა მაკეტი. ტელეფონის ეკრანზე შეგიძლიათ დააჭიროთ ღილაკებს და გაიაროთ მთელი გზა: მისამართიდან გადახდამდე და ექთნის ვიზიტამდე.</p>
-<h2>რისთვის გაკეთდა</h2>
-<p>რომ დეველოპმენტის დაწყებამდე ერთად ვნახოთ, როგორ იმუშავებს სერვისი რეალურად, შევთანხმდეთ ლოგიკაზე და გამოვავლინოთ ის ადგილები, სადაც კლინიკის გადაწყვეტილებაა საჭირო.</p>
-<h2>როგორ გამოვიყენოთ</h2>
-<ul><li>მარჯვნივ ტელეფონია: დააჭირეთ „ანალიზები ბინაზე“ და გაჰყევით ნაბიჯებს.</li>
-<li>მარცხნივ ყველა ეკრანის სიაა, შუაში კი აღწერა, რა არის მიმდინარე ეკრანი და რატომ არის ასე.</li>
-<li>„ვიზიტის ეტაპი“ და „სიტუაციები“ აჩვენებს, როგორ იქცევა აპი სხვადასხვა შემთხვევაში. ზემოთ შეგიძლიათ ექთნის ხედზე გადართვა.</li></ul>
-<div class="foot"><span>მონაცემები სანიმუშოა. რუკა, გადახდა და შეტყობინებები იმიტირებულია, რეალური შეკვეთა არ იქმნება.</span><button class="go" id="introGo">დაწყება</button></div>
+<p>სერვისის მუშა მაკეტი. დააჭირეთ ტელეფონზე „ანალიზები ბინაზე“ და გაიარეთ გზა მისამართიდან ექთნის ვიზიტამდე.</p>
+<ul><li>ისრებით გადადიხართ გვერდებს შორის.</li>
+<li>თითო გვერდს ახლავს აღწერა და სიტუაციების გადამრთველი.</li>
+<li>„ექთანი“ რთავს ექთნის ხედს.</li></ul>
+<div class="foot"><span>მონაცემები სანიმუშოა, რეალური შეკვეთა არ იქმნება.</span><button class="go" id="introGo">დაწყება</button></div>
 </div></div>
 <button id="drawerBtn">აღწერა და მართვა</button>
 <script>const FLOWS=[["1. მთავარი გვერდი", ["Home", "HomeScheduled", "HomeLive", "Profile"]], ["2. გაცნობა და მისამართი", ["Intro", "Address", "MapPin", "AddressDetails", "OutOfZone", "LocationDenied", "ManageAddresses"]], ["3. პაციენტები", ["Patients", "AddPatient", "ManagePatients"]], ["4. ანალიზები", ["Analyses", "AnalysesCopy", "Package", "SearchEmpty", "PrepSheet", "Loading", "Offline"]], ["5. თარიღი და დრო", ["DateTime", "NoSlots", "EditTime"]], ["6. შეჯამება და გადახდა", ["Review", "Insurance", "PayMethod", "ReserveExpired", "PayFailed", "Success"]], ["7. ვიზიტის დღე", ["Tracking", "TrackingLate", "TrackingArrived", "Completed", "CompletedPartial", "NoShow"]], ["8. გამოძახების მართვა", ["Booking", "BookingLocked", "Reschedule", "CancelSheet", "ClinicCancelled", "BookingsActive", "History", "HistoryEmpty", "Notifications", "BookingsActiveEmpty"]], ["10. დამატებითი შესაძლებლობები (შემოთავაზება)", ["AIChat", "NurseList", "NurseVisit", "NurseArrived", "NurseCollect"]]];
