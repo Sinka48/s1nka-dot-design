@@ -535,7 +535,20 @@ button:focus-visible,.ni:focus-visible{outline:2px solid #FDBA2D;outline-offset:
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 #side>*,#paneCtl>*,#ctl>*{flex:none}
 #ctl{display:flex;flex-direction:column;gap:12px}
-@media (max-width:759px){#drawerBtn{top:50px;bottom:auto;right:10px;padding:8px 13px;box-shadow:none}}
+@media (max-width:759px){
+ #bar{flex-wrap:nowrap;padding:8px 10px;gap:8px}
+ .brand2{display:none}
+ .stepper{flex:1;margin:0}
+ #now{flex:1;max-width:none;font-size:13px}
+ #main{padding-bottom:58px}
+ body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:58px;background:var(--card);border-top:1px solid var(--line2);z-index:101}
+ #roleSeg{position:fixed;left:10px;bottom:10px;z-index:102}
+ #roleSeg button{padding:8px 11px}
+ #drawerBtn{top:auto;bottom:10px;right:10px;z-index:102;padding:10px 13px;box-shadow:none;white-space:nowrap}
+ #side{bottom:58px;max-height:calc(78% - 58px);transform:translateY(calc(105% + 58px));box-shadow:0 -12px 40px rgba(16,39,74,.25)}
+ #side.open{transform:none}
+}
+@media (max-width:379px){#roleSeg button{padding:8px 8px;font-size:11px}#drawerBtn{padding:10px 10px;font-size:11px}}
 
 #phone .scr.navtop{background:linear-gradient(#10274A 0,#10274A 24px,#fff 24px)}
 #phone .scr.navtop .scroll>.pad{background:#fff;padding-bottom:32px;margin-bottom:-32px;min-height:440px}
